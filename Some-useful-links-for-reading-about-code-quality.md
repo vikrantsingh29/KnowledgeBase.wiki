@@ -1,4 +1,4 @@
-**Some useful links for breading about code quality**
+**Some useful links for reading about code quality**
 1. **Clean Code: A Handbook of Agile Software Craftsmanship by Robert C. Martin** - https://www.goodreads.com/book/show/3735293-clean-code
 2. **Java Code Conventions** -https://www.oracle.com/technetwork/java/codeconventions-150003.pdf
 3. **10 good habits that will help keep your code clean by Micheal Toppa**- https://www.youtube.com/watch?v=UjhX2sVf0eg
